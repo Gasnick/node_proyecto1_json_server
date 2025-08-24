@@ -1,0 +1,21 @@
+{
+  "name": "proyecto1_json-server",
+  "version": "0.0.1",
+  "description": "proyecto de inicio en node.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "json-server --watch src/db.json",
+    "build": "node src/index.js"
+  },
+  "author": "Nico Gasco",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "json-server": "^1.0.0-beta.3"
+  }
+}

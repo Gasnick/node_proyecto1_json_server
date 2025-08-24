@@ -1,0 +1,54 @@
+{
+  "profesores": [
+    {
+      "id": "2a45",
+      "nombre": "Jesus",
+      "apellido": "Vera",
+      "materias": [
+        {
+          "nombre": "m4"
+        },
+        {
+          "nombre": "m5"
+        },
+        {
+          "nombre": "m6"
+        }
+      ]
+    }
+  ],
+  "alumnos": [
+    {
+      "nombre": "fulano",
+      "apellido": "guti",
+      "promedio": 9,
+      "id": "b9d9"
+    },
+    {
+      "nombre": "mengano",
+      "apellido": "pepito",
+      "promedio": 7.6,
+      "id": "ae80"
+    }
+  ],
+  "cursos": [
+    {
+      "nombre": "curso1",
+      "duracion": 4,
+      "dificultad": "A",
+      "id": "1907"
+    },
+    {
+      "nombre": "curso2",
+      "duracion": 3.4,
+      "dificultad": "B",
+      "id": "9c3d"
+    },
+    {
+      "nombre": "curso3",
+      "duracion": 5,
+      "dificultad": "M",
+      "id": "55e3"
+    }
+  ]
+}
